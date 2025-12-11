@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f9f4d8;
+}
+
+.header {
+  background: #9c4f1d;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  align-items: left;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav button {
+  background: gold;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(90deg, #f0a058);
+  padding: 80px 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text p {
+  color: white;
+  font-size: 22px;
+}
+
+.hero-text h1 {
+  font-size: 52px;
+  color: white;
+  margin: 14px 0;
+  line-height: 1.1;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+}
+
+.btn-primary {
+  background: gold;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.hero-img {
+  width: 340px;
+  filter: drop-shadow(0px 10px 15px rgba(0,0,0,0.3));
+}
+
+/* ========== OPCIONES ========== */
+.opciones {
+  text-align: center;
+  padding: 90px 40px;
+  background: #f8f2d9;
+}
+
+.opciones h2 {
+  font-size: 36px;
+  color: #e38b36;
+}
+
+.subtitulo {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #555;
+}
+
+.opciones-img {
+  width: 85%;
+  max-width: 900px;
+  margin: 50px auto;
+  display: block;
+  border-radius: 30px;
+  box-shadow: 0px 15px 30px rgba(0,0,0,0.2);
+}
+
+.provecho {
+  color: #e38b36;
+  font-size: 32px;
+  margin-top: 40px;
+}
+
+/* ========== QUIÉNES SOMOS ========== */
+.quienes-somos {
+  background: white;
+  padding: 90px 60px;
+  text-align: center;
+}
+
+.quienes-somos h2 {
+  color: #e38b36;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.quienes-somos p {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  color: #555;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  background: #e38b36;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+  margin-bottom: 35px;
+}
+
+.footer-links p {
+  margin: 7px 0;
+  cursor: pointer;
+}
+
+.footer-logo {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-copy {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    margin-top: 40px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
